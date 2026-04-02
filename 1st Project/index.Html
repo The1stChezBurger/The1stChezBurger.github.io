@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Simple 2D Shooter</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Joystick library for mobile touch controls -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/nipplejs/0.10.1/nipplejs.min.js"></script>
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- Mobile Controls (Hidden on PC automatically) -->
+        <div id="joystick-zone"></div>
+        <button id="shootBtn">SHOOT</button>
+        
+        <div id="score">Score: 0</div>
+        <div id="gameOver" style="display:none;">
+            <h2>Game Over</h2>
+            <button id="restartBtn">Play Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
